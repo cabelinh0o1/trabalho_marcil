@@ -3,7 +3,7 @@
     padding: 0;
     box-sizing: border-box;
     font-family: "inter",sans-serif;
-    max-width: 12rem;
+    max-width: auto;
 }
 
 body{
@@ -19,9 +19,6 @@ header{
     padding: 20px;
     text-align: center;
     color: #FFF;
-    h1{
-        text-align: center;
-    }
 }
 
 h1{
@@ -35,6 +32,7 @@ fieldset{
     position: absolute;
     top: 50%;
     left: 50%;
+    right: 50%;
     transform: translate(-50%, -50%);
 }
 

@@ -27,10 +27,11 @@ header{
         padding: 20px 10px;
         width: 40rem;
         height: 30rem;
+        border-radius: 2rem;
     }
     p{
         padding-inline: 20px 10px;
-        font-size: 30px;
+        font-size: 18px;
         display: flex;
     }
     h2{
